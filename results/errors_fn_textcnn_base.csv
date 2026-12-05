@@ -1,0 +1,8 @@
+﻿label,text,clean,n_tokens,n_chars,prob,pred
+spam,Are you unique enough? Find out from 30th August. www.areyouunique.co.uk,are you unique enough? find out from 30th august. <url>,12,72,0.19841541,0
+spam,"Latest News! Police station toilet stolen, cops have nothing to go on!","latest news! police station toilet stolen, cops have nothing to go on!",15,70,0.12899081,0
+spam,"In The Simpsons Movie released in July 2007 name the band that died at the start of the film? A-Green Day, B-Blue Day, C-Red Day. (Send A, B or C)","in the simpsons movie released in july <num> name the band that died at the start of the film? a green day, b blue day, c red day. send a, b or c",38,146,0.049072057,0
+spam,"0A$NETWORKS allow companies to bill for SMS, so they are responsible for their ""suppliers"", just as a shop has to give a guarantee on what they sell. B. G.","0a networks allow companies to bill for sms, so they are responsible for their suppliers , just as a shop has to give a guarantee on what they sell. b. g.",35,155,0.03933458,0
+spam,RCT' THNQ Adrian for U text. Rgds Vatian,rct' thnq adrian for u text. rgds vatian,9,40,0.013662039,0
+spam,dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?,dating i have had two of these. only started after i sent a text to talk sport radio last week. any connection do you think or coincidence?,30,139,0.003547341,0
+spam,"Do you ever notice that when you're driving, anyone going slower than you is an idiot and everyone driving faster than you is a maniac?","do you ever notice that when you're driving, anyone going slower than you is an idiot and everyone driving faster than you is a maniac?",27,135,0.0023901695,0

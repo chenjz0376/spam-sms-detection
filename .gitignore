@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/*.pt
+data/raw/*.zip
+data/processed/*.csv
+results/*.npy
+results/*.log
+*.docx
+~$*.docx

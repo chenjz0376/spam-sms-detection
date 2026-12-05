@@ -1,0 +1,68 @@
+{
+  "tfidf+NB": {
+    "accuracy": {
+      "mean": 0.9878,
+      "std": 0.005
+    },
+    "precision": {
+      "mean": 0.9848,
+      "std": 0.0066
+    },
+    "recall": {
+      "mean": 0.916,
+      "std": 0.0343
+    },
+    "f1": {
+      "mean": 0.9489,
+      "std": 0.0212
+    },
+    "roc_auc": {
+      "mean": 0.9894,
+      "std": 0.0048
+    }
+  },
+  "tfidf+SVM": {
+    "accuracy": {
+      "mean": 0.986,
+      "std": 0.0032
+    },
+    "precision": {
+      "mean": 0.9818,
+      "std": 0.012
+    },
+    "recall": {
+      "mean": 0.9051,
+      "std": 0.0313
+    },
+    "f1": {
+      "mean": 0.9414,
+      "std": 0.0142
+    },
+    "roc_auc": {
+      "mean": 0.9933,
+      "std": 0.0034
+    }
+  },
+  "textcnn": {
+    "accuracy": {
+      "mean": 0.9866,
+      "std": 0.0042
+    },
+    "precision": {
+      "mean": 0.9633,
+      "std": 0.0162
+    },
+    "recall": {
+      "mean": 0.9285,
+      "std": 0.0364
+    },
+    "f1": {
+      "mean": 0.945,
+      "std": 0.0176
+    },
+    "roc_auc": {
+      "mean": 0.9901,
+      "std": 0.0073
+    }
+  }
+}

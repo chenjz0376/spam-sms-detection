@@ -1,0 +1,5 @@
+{
+  "n": 518,
+  "textcnn_ms_per_msg": 0.95,
+  "bilstm_ms_per_msg": 2.61
+}

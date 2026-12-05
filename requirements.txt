@@ -1,0 +1,9 @@
+# 核心依赖
+torch>=2.4
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+wordcloud>=1.9
+transformers>=4.40      # 仅 bert_finetune.py 需要
+python-docx>=1.1        # 仅生成报告附图时需要

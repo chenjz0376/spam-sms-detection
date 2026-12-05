@@ -1,0 +1,3 @@
+﻿label,text,clean,n_tokens,n_chars,prob,pred
+ham,"Derp. Which is worse, a dude who always wants to party or a dude who files a complaint about the three drug abusers he lives with","derp. which is worse, a dude who always wants to party or a dude who files a complaint about the three drug abusers he lives with",28,129,0.59879076,1
+ham,"Funny fact Nobody teaches volcanoes 2 erupt, tsunamis 2 arise, hurricanes 2 sway aroundn no 1 teaches hw 2 choose a wife Natural disasters just happens","funny fact nobody teaches volcanoes <num> erupt, tsunamis <num> arise, hurricanes <num> sway aroundn no <num> teaches hw <num> choose a wife natural disasters just happens",28,151,0.8045208,1
