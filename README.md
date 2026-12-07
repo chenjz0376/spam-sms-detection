@@ -2,6 +2,8 @@
 
 《深度学习实践》课程大作业 · 基础题 2。
 
+代码仓库：<https://github.com/chenjz0376/spam-sms-detection>
+
 在 UCI SMS Spam Collection v.1（5574 条英文短信，去重后 5158 条）上完成垃圾短信二分类，
 自实现 TextCNN、BiLSTM-Attention、Transformer Encoder 三种网络，与 TF-IDF 传统基线、
 轻量 BERT 微调做系统对比，并给出集成方案与推理脚本。
